@@ -1,5 +1,11 @@
 This file describes changes in the Repsn package.
 
+## 3.1.4 (2026-12-08)
+
+  - Fix `IsReducibleRepresentation`, which always returned `true`
+  - Speed up `ExtendedRepresentation`, in particular with GAP 4.17 or
+    later
+
 ## 3.1.3 (2026-07-31)
 
   - Remove the SmallGrp package dependency from the test suite
