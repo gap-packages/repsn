@@ -1,14 +1,3 @@
-<?xml version="1.0" encoding="utf-8"?>
-
-<!DOCTYPE Book SYSTEM "gapdoc.dtd">
-
-<Book Name="repsn">
-
-<#Include SYSTEM "title.xml">
-<TableOfContents/>
-<Body>
-
-
 <Chapter><Heading>Introduction</Heading>
 
 
@@ -552,9 +541,3 @@ gap> EquivalentBlockRepresentation( con );
   </Section>
 
 </Chapter>
-
-</Body>
-
-<Bibliography Databases="repsn"/>
-<TheIndex/>
-</Book>
