@@ -20,7 +20,7 @@ homepage at <https://gap-packages.github.io/repsn/>.
 If you encounter problems, please report them via our issue tracker:
   <https://github.com/gap-packages/repsn/issues>.
 
-When sending a bug report, please to to include enough information so
+When sending a bug report, please to include enough information so
 that we can reproduce the problem, including the exact version of GAP
 and REPSN involved, your operating system, what you did, what you
 expected, and what happened instead.

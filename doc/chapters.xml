@@ -14,7 +14,7 @@ characteristic zero of finite groups. Most of the functions in <Package>Repsn</P
   has a linear constituent with multiplicity one. In this case we
   say <M>H</M> is a <E>character subgroup</E> relative to <M>\chi</M> (or a
  <M>\chi</M>-subgroup). A <M>\chi</M>-subgroup for each irreducible character
- <M>\chi</M> of degree less than 100 of simple groups and their covers are
+ <M>\chi</M> of degree less than 100 of simple groups and their covers is
  listed in <Cite Key="Dab-06"/> and <Cite Key="Dab-07"/>.
   
  <P/>All <Package>Repsn</Package> functions are written entirely in the &GAP; language. It
@@ -60,7 +60,7 @@ principle the same methods can be extended to characters of larger degree.
 
 The main methods in these functions which are used to construct representations 
 of finite groups are Induction, Extension, Tensor Product and Dixon's method 
-(for constructing representations of simple groups and their covers) <Cite Key="Dab-05"/>, and Projective Representation method <Cite Key="DD-10"/>.
+(for constructing representations of simple groups and their covers) <Cite Key="Dab-05"/>, and the Projective Representation method <Cite Key="DD-10"/>.
 
 
   <Section>
@@ -82,7 +82,7 @@ map) is a matrix group which is isomorphic to <M>G</M> modulo the
  kernel of the map. If <M>G</M> is a solvable group then there is no restriction 
 on the degree of <A>chi</A>. In the case that <M>G</M> is not solvable and the character <A>chi</A>
 has degree bigger than 100
-the output maybe is not correct. In this case sometimes the output mapping does not 
+the output may not be correct. In this case sometimes the output mapping does not 
 afford the given character or it does not return any mapping.
 
  <Example>
